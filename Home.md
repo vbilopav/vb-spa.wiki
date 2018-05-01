@@ -63,3 +63,20 @@ TOC
     - [`.reveal(location)`](/vbilopav/vb-spa/wiki/4.-Client-Router#reveallocation)
     - [`.getData()`](/vbilopav/vb-spa/wiki/4.-Client-Router#getdata)
     - [`.useViewManager(viewManager)`](/vbilopav/vb-spa/wiki/4.-Client-Router#useviewmanagerviewmanager)
+
+***
+
+[5. View Engine](/vbilopav/vb-spa/wiki/5.-View-Engine)
+- [Intro](/vbilopav/vb-spa/wiki/5.-View-Engine#intro)
+- [How it works?](/vbilopav/vb-spa/wiki/5.-View-Engine#how-it-works)
+    - [Text templates](/vbilopav/vb-spa/wiki/5.-View-Engine#text-templates)
+    - [Parametrized text templates](/vbilopav/vb-spa/wiki/5.-View-Engine#parametrized-text-templates)
+    - [Class modules](/vbilopav/vb-spa/wiki/5.-View-Engine#class-modules)
+        - [`constructor({id, element, options}, ...injected)`](/vbilopav/vb-spa/wiki/5.-View-Engine#constructorid-element-options-injected)
+            - [`id`](/vbilopav/vb-spa/wiki/5.-View-Engine#id)
+            - [`element`](/vbilopav/vb-spa/wiki/5.-View-Engine#element)
+            - [`options`](/vbilopav/vb-spa/wiki/5.-View-Engine#options)
+            - [`...injected`](/vbilopav/vb-spa/wiki/5.-View-Engine#injected)
+        - [Methods `render({params, element})` and `change({params, element})`](/vbilopav/vb-spa/wiki/5.-View-Engine#methods-renderparams-element-and-changeparams-element)
+        - [Events `rendered({params, element})` and `changed({params, element})`](/vbilopav/vb-spa/wiki/5.-View-Engine#events-renderedparams-element-and-changedparams-element)
+    - [Declarative code in modules](/vbilopav/vb-spa/wiki/5.-View-Engine#declarative-code-in-modules)
