@@ -1,1 +1,65 @@
-Welcome to the vb-spa wiki!
+TOC
+
+***
+
+[0. Introduction](/vbilopav/vb-spa/wiki/0.-Introduction)
+- [Single Page Applications](/vbilopav/vb-spa/wiki/0.-Introduction#single-page-applications)
+- [Classic Web Application model](/vbilopav/vb-spa/wiki/0.-Introduction#classic-web-application-model)
+- [Advanced / Evolved Web Application Model](/vbilopav/vb-spa/wiki/0.-Introduction#advanced--evolved-web-application-model)
+- [Single Page Application Model](/vbilopav/vb-spa/wiki/0.-Introduction#single-page-application-model)
+- [Framework components](/vbilopav/vb-spa/wiki/0.-Introduction#framework-components)
+    - [URL Router](/vbilopav/vb-spa/wiki/0.-Introduction#url-router)
+    - [View Engine](/vbilopav/vb-spa/wiki/0.-Introduction#view-engine)
+    - [Template Engine](/vbilopav/vb-spa/wiki/0.-Introduction#template-engine)
+    - [Model Binder](/vbilopav/vb-spa/wiki/0.-Introduction#model-binder)
+- [Common myths](/vbilopav/vb-spa/wiki/0.-Introduction#common-myths)
+    - [Myth 1. SPA applications are only for small tool-like web application, not appropriate for big web application like news portals or blogs that serve hundred thousands of users.](/vbilopav/vb-spa/wiki/0.-Introduction#myth-1-spa-applications-are-only-for-small-tool-like-web-application-not-appropriate-for-big-web-application-like-news-portals-or-blogs-that-serve-hundred-thousands-of-users)
+    - [Myth 2. SPA applications are heavy, initial download is huge.](/vbilopav/vb-spa/wiki/0.-Introduction#myth-2-spa-applications-are-heavy-initial-download-is-huge)
+    - [Myth 3. SPA applications are not scalable.](/vbilopav/vb-spa/wiki/0.-Introduction#myth-3-spa-applications-are-not-scalable)
+    - [Myth 4. SPA applications are expensive.](/vbilopav/vb-spa/wiki/0.-Introduction#myth-4-spa-applications-are-expensive)
+    - [Myth 5. SPA applications have complicated and sophisticated security schema.](/vbilopav/vb-spa/wiki/0.-Introduction#myth-5-spa-applications-have-complicated-and-sophisticated-security-schema)
+    - [Myth 6. SPA applications are complicated to build.](https://github.com/vbilopav/vb-spa/wiki/0.-Introduction#myth-6-spa-applications-are-complicated-to-build)
+
+***
+
+[1. Modularity](/vbilopav/vb-spa/wiki/1.-Modularity)
+- [Intro](/vbilopav/vb-spa/wiki/1.-Modularity#intro)
+- [Ok, so, how does it work?](/vbilopav/vb-spa/wiki/1.-Modularity#ok-so-how-does-it-work)
+- [Module loader known limitations](/vbilopav/vb-spa/wiki/1.-Modularity#module-loader-known-limitations)
+
+***
+
+[2. Template engine](/vbilopav/vb-spa/wiki/2.-Template-engine)
+- [Intro](/vbilopav/vb-spa/wiki/2.-Template-engine#intro)
+- [So, how does it works?](/vbilopav/vb-spa/wiki/2.-Template-engine#so-how-does-it-works)
+    - [Passing values](/vbilopav/vb-spa/wiki/2.-Template-engine#passing-values)
+    - [Template helpers](/vbilopav/vb-spa/wiki/2.-Template-engine#template-helpers)
+    - [`forEach` and `if` helpers](/vbilopav/vb-spa/wiki/2.-Template-engine#foreach-and-if-helpers)
+    - [Template imports and template composition](/vbilopav/vb-spa/wiki/2.-Template-engine)
+    - [Local (temporary) helpers](/vbilopav/vb-spa/wiki/2.-Template-engine#local-temporary-helpers)
+    - [Debugging templates](/vbilopav/vb-spa/wiki/2.-Template-engine#debugging-templates)
+
+***
+
+[3. Cross origin modules](/vbilopav/vb-spa/wiki/3.-Cross-origin-modules)
+- [Intro](/vbilopav/vb-spa/wiki/3.-Cross-origin-modules#intro)
+- [So, how does it work?](/vbilopav/vb-spa/wiki/3.-Cross-origin-modules#so-how-does-it-work)
+
+***
+
+[4. Client Router](/vbilopav/vb-spa/wiki/4.-Client-Router)
+- [Intro](/vbilopav/vb-spa/wiki/4.-Client-Router#intro)
+- [Ok, so have does it work?](/vbilopav/vb-spa/wiki/4.-Client-Router#ok-so-have-does-it-work)
+- [Router class](/vbilopav/vb-spa/wiki/4.-Client-Router#router-class)
+    - [constructor options](/vbilopav/vb-spa/wiki/4.-Client-Router#constructor-options)
+        - [`event navigate({router, route, params})`](/vbilopav/vb-spa/wiki/4.-Client-Router#event-navigaterouter-route-params)
+        - [`event leave({router, route})`](/vbilopav/vb-spa/wiki/4.-Client-Router#event-leaverouter-route)
+        - [`event error({router, uri})`](/vbilopav/vb-spa/wiki/4.-Client-Router#event-errorrouter-uri)
+        - [`hash`](/vbilopav/vb-spa/wiki/4.-Client-Router#hash)
+        - [`test`](/vbilopav/vb-spa/wiki/4.-Client-Router#test)
+        - [`routes`](/vbilopav/vb-spa/wiki/4.-Client-Router#routes)
+    - [`.start()`](/vbilopav/vb-spa/wiki/4.-Client-Router#start)
+    - [`.navigate(location)`](/vbilopav/vb-spa/wiki/4.-Client-Router#navigatelocation)
+    - [`.reveal(location)`](/vbilopav/vb-spa/wiki/4.-Client-Router#reveallocation)
+    - [`.getData()`](/vbilopav/vb-spa/wiki/4.-Client-Router#getdata)
+    - [`.useViewManager(viewManager)`](/vbilopav/vb-spa/wiki/4.-Client-Router#useviewmanagerviewmanager)
