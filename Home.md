@@ -80,3 +80,9 @@ TOC
         - [Methods `render({params, element})` and `change({params, element})`](/vbilopav/vb-spa/wiki/5.-View-Engine#methods-renderparams-element-and-changeparams-element)
         - [Events `rendered({params, element})` and `changed({params, element})`](/vbilopav/vb-spa/wiki/5.-View-Engine#events-renderedparams-element-and-changedparams-element)
     - [Declarative code in modules](/vbilopav/vb-spa/wiki/5.-View-Engine#declarative-code-in-modules)
+
+***
+
+[6. HTML Element Extensions](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions)
+- [Intro](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions#intro)
+- [Extensions](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions#extensions)
