@@ -119,6 +119,8 @@ TOC
 - [Intro](/vbilopav/vb-spa/wiki/9.-Directory-structure#intro)
 - [Directory structure](/vbilopav/vb-spa/wiki/9.-Directory-structure#directory-structure)
 
+***
+
 [10. Page anatomy and application structure](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#application-structure)
 - [Application structure](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#application-structure)
     - [`index.html` dependencies](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#indexhtml-dependencies)
