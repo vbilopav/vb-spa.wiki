@@ -86,3 +86,47 @@ TOC
 [6. HTML Element Extensions](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions)
 - [Intro](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions#intro)
 - [Extensions](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions#extensions)
+    - [`find`](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions#find)
+    - [`findAll`](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions#findall)
+    - [`show`](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions#show)
+    - [`hide`](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions#hide)
+    - [`html`](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions#html)
+    - [`append`](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions#append)
+    - [`appendTo`](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions#appendto)
+    - [`addClass`](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions#addclass)
+    - [`removeClass`](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions#removeclass)
+    - [`on`](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions#on)
+    - [`off`](/vbilopav/vb-spa/wiki/6.-HTML-Element-Extensions#off)
+
+***
+
+[7. JavaScript and HTML Mixing](/vbilopav/vb-spa/wiki/7.-JavaScript-and-HTML-Mixing)
+- [Intro](https://github.com/vbilopav/vb-spa/wiki/7.-JavaScript-and-HTML-Mixing#intro)
+- [Ok, so how does it work?](/vbilopav/vb-spa/wiki/7.-JavaScript-and-HTML-Mixing#ok-so-how-does-it-work)
+
+***
+
+[8. Model Binding](/vbilopav/vb-spa/wiki/8.-Model-Binding)
+- [Intro](/vbilopav/vb-spa/wiki/8.-Model-Binding#intro)
+- [So, how does it work?](/vbilopav/vb-spa/wiki/8.-Model-Binding#so-how-does-it-work)
+    - [Declarative binding](/vbilopav/vb-spa/wiki/8.-Model-Binding#declarative-binding)
+    - [Binding context](/vbilopav/vb-spa/wiki/8.-Model-Binding#binding-context)
+    - [Programmatic binding](/vbilopav/vb-spa/wiki/8.-Model-Binding#programmatic-binding)
+
+***
+
+[9. Directory structure](/vbilopav/vb-spa/wiki/9.-Directory-structure)
+- [Intro](/vbilopav/vb-spa/wiki/9.-Directory-structure#intro)
+- [Directory structure](/vbilopav/vb-spa/wiki/9.-Directory-structure#directory-structure)
+
+[10. Page anatomy and application structure](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#application-structure)
+- [Application structure](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#application-structure)
+    - [`index.html` dependencies](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#indexhtml-dependencies)
+    - [`index.html` anatomy](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#indexhtml-anatomy)
+        - [Setting up basic application configuration in page head](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#setting-up-basic-application-configuration-in-page-head)
+        - [Including style sheet files](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#including-style-sheet-files)
+        - [Feature detection script and loading screen](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#feature-detection-script-and-loading-screen)
+        - [Application container](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#application-container)
+        - [Loading and configuring default module loader](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#loading-and-configuring-default-module-loader)
+    - [Application entry point - `main` module](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#application-entry-point---main-module)
+    - [Application module - `app` module](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#application-module---app-module)
