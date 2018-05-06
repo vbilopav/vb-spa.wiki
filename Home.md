@@ -121,7 +121,7 @@ TOC
 
 ***
 
-[10. Page anatomy and application structure](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#application-structure)
+[10. Page anatomy and application structure](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure)
 - [Application structure](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#application-structure)
     - [`index.html` dependencies](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#indexhtml-dependencies)
     - [`index.html` anatomy](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#indexhtml-anatomy)
@@ -132,3 +132,13 @@ TOC
         - [Loading and configuring default module loader](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#loading-and-configuring-default-module-loader)
     - [Application entry point - `main` module](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#application-entry-point---main-module)
     - [Application module - `app` module](/vbilopav/vb-spa/wiki/10.--Page-anatomy-and-application-structure#application-module---app-module)
+
+***
+
+[11. Build system](/vbilopav/vb-spa/wiki/11.-Build-system)
+- [Intro](/vbilopav/vb-spa/wiki/11.-Build-system#intro)
+- [How does it work?](/vbilopav/vb-spa/wiki/11.-Build-system#how-does-it-work)
+    - [Directory and file structure](/vbilopav/vb-spa/wiki/11.-Build-system#directory-and-file-structure)
+    - [Multistage build](/vbilopav/vb-spa/wiki/11.-Build-system#multistage-build)
+    - [Build tool options](/vbilopav/vb-spa/wiki/11.-Build-system#build-tool-options)
+    - [Configuration files](/vbilopav/vb-spa/wiki/11.-Build-system#configuration-files)
