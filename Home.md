@@ -193,5 +193,5 @@ TOC
     - [`app.moduleBundles: {...}`]()
     - [`app.moduleBundles['main']: {...}`]()
     - [`app.moduleBundles['main'].includes: "all"`]()
-    - [`app.moduleBundles['main'].excludes:     - [...]`]()
+    - [`app.moduleBundles['main'].excludes: [...]`]()
     - [`app.moduleBundles['main'].entryPoint: true`]()
