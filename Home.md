@@ -146,7 +146,7 @@ TOC
 ***
 
 [12. Build Tool Main Configuration](/vbilopav/vb-spa/wiki/12.-Build-Tool-Main-Configuration)
-- [Main configuration file]
+- [Main configuration file]()
 - [Main configuration values]()
     - [`sourceDir: "../"`]()
     - [`buildDir: "./build"`]()
@@ -191,7 +191,7 @@ TOC
     - [`app.minifyEsOptions: null`]()
     - [`app.htmlMinifierOptions: {...}`]()
     - [`app.moduleBundles: {...}`]()
-    - [`app.moduleBundles    - ['main']: {...}`]()
-    - [`app.moduleBundles    - ['main'].includes: "all"`]()
-    - [`app.moduleBundles    - ['main'].excludes:     - [...]`]()
-    - [`app.moduleBundles    - ['main'].entryPoint: true`]()
+    - [`app.moduleBundles['main']: {...}`]()
+    - [`app.moduleBundles['main'].includes: "all"`]()
+    - [`app.moduleBundles['main'].excludes:     - [...]`]()
+    - [`app.moduleBundles['main'].entryPoint: true`]()
