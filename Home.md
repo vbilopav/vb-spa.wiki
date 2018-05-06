@@ -145,7 +145,7 @@ TOC
 
 ***
 
-[12. Build Tool Main Configuration](/vbilopav/vb-spa/wiki/12.-Build-Tool-Main-Configuration)
+[12. Build tool main configuration](/vbilopav/vb-spa/wiki/12.-Build-Tool-Main-Configuration)
 - [Main configuration file](/vbilopav/vb-spa/wiki/12.-Build-Tool-Main-Configuration#main-configuration-file)
 - [Main configuration values](/vbilopav/vb-spa/wiki/12.-Build-Tool-Main-Configuration#main-configuration-values)
     - [`sourceDir: "../"`](/vbilopav/vb-spa/wiki/12.-Build-Tool-Main-Configuration#sourcedir-)
