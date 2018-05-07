@@ -195,3 +195,19 @@ TOC
     - [`app.moduleBundles['main'].includes: "all"`](/vbilopav/vb-spa/wiki/12.-Build-Tool-Main-Configuration#appmodulebundlesmainincludes-all)
     - [`app.moduleBundles['main'].excludes: [...]`](/vbilopav/vb-spa/wiki/12.-Build-Tool-Main-Configuration#appmodulebundlesmainexcludes-)
     - [`app.moduleBundles['main'].entryPoint: true`](/vbilopav/vb-spa/wiki/12.-Build-Tool-Main-Configuration#appmodulebundlesmainentrypoint-true)
+
+***
+
+[13. Configuration for application directories](/vbilopav/vb-spa/wiki/13.-Configuration-for-application-directories)
+- [Intro](/vbilopav/vb-spa/wiki/13.-Configuration-for-application-directories#intro)
+- [Configuration for `app` directory files](/vbilopav/vb-spa/wiki/13.-Configuration-for-application-directories#configuration-for-app-directory-files)
+    - [`minify: true`](/vbilopav/vb-spa/wiki/13.-Configuration-for-application-directories#minify-true)
+    - [`minifyInlineHtml: true`](/vbilopav/vb-spa/wiki/13.-Configuration-for-application-directories#minifyinlinehtml-true)
+    - [`minifyEngine: "..."`](/vbilopav/vb-spa/wiki/13.-Configuration-for-application-directories#minifyengine-)
+    - [`module: "..."`](/vbilopav/vb-spa/wiki/13.-Configuration-for-application-directories#module-)
+- [Configuration for `css` directory files](/vbilopav/vb-spa/wiki/13.-Configuration-for-application-directories#configuration-for-css-directory-files)
+     - [`minify: true`](/vbilopav/vb-spa/wiki/13.-Configuration-for-application-directories#minify-true-1)
+- [Configuration of `libs` directory files](/vbilopav/vb-spa/wiki/13.-Configuration-for-application-directories#configuration-of-libs-directory-files)
+     - [`minify: true`](/vbilopav/vb-spa/wiki/13.-Configuration-for-application-directories#minify-true-2)
+     - [`minifyEngine: "..."`](/vbilopav/vb-spa/wiki/13.-Configuration-for-application-directories#minifyengine--1)
+     - [`module: "..."`](/vbilopav/vb-spa/wiki/13.-Configuration-for-application-directories#module--1)
