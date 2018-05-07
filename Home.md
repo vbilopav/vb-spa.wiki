@@ -78,6 +78,7 @@ TOC
             - [`options`](/vbilopav/vb-spa/wiki/5.-View-Engine#options)
             - [`...injected`](/vbilopav/vb-spa/wiki/5.-View-Engine#injected)
         - [Methods `render({params, element})` and `change({params, element})`](/vbilopav/vb-spa/wiki/5.-View-Engine#methods-renderparams-element-and-changeparams-element)
+        - [Resolving promises and `async` and `await`](/vbilopav/vb-spa/wiki/5.-View-Engine#resolving-promises-and-async-and-await)
         - [Events `rendered({params, element})` and `changed({params, element})`](/vbilopav/vb-spa/wiki/5.-View-Engine#events-renderedparams-element-and-changedparams-element)
     - [Declarative code in modules](/vbilopav/vb-spa/wiki/5.-View-Engine#declarative-code-in-modules)
 
