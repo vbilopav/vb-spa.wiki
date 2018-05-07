@@ -212,3 +212,10 @@ TOC
      - [`minify: true`](/vbilopav/vb-spa/wiki/13.-Configuration-for-application-directories#minify-true-2)
      - [`minifyEngine: "..."`](/vbilopav/vb-spa/wiki/13.-Configuration-for-application-directories#minifyengine--1)
      - [`module: "..."`](/vbilopav/vb-spa/wiki/13.-Configuration-for-application-directories#module--1)
+
+***
+
+[14. Bundle configurations and fine tuning](/vbilopav/vb-spa/wiki/14.-Bundle-configurations-and-fine-tuning)
+- [Intro](/vbilopav/vb-spa/wiki/14.-Bundle-configurations-and-fine-tuning#intro)
+- [How that works?](/vbilopav/vb-spa/wiki/14.-Bundle-configurations-and-fine-tuning#how-that-works)
+- [Fine tuning](/vbilopav/vb-spa/wiki/14.-Bundle-configurations-and-fine-tuning#fine-tuning)
